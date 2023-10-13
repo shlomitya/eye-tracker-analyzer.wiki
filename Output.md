@@ -58,6 +58,9 @@ The structure of the analysis struct is as follows:
     * left_eye (struct) - A structure containing raw gaze data of the left eye. Comprises of two variables:
       * x [matrix] -  A _T_ x _S_ matrix in which each element shows the horizontal gaze position [pixels] of the left eye for samples 1 to _s<sub>t</sub>_ (columns) for trials 1 to _t_ (rows). NaN indicates a missing value. As this matrix is created trial-wise, it is possible NaN will be appended to the end of the row if a longer segment is added to the matrix during analysis.
       * y [matrix] -  A _T_ x _S_ matrix in which each element shows the vertical gaze position [pixels] of the left eye for samples 1 to _s<sub>t</sub>_ (columns) for trials 1 to _t_ (rows). NaN indicates a missing value. As this matrix is created trial-wise, it is possible NaN will be appended to the end of the row if a longer segment is added to the matrix during analysis.
+  * metadata - Stores information related to the original .edf file. Has two fields, as follows:
+    * sampling_rate - The original sampling rate (Hz) used to record the data.
+    * original_filename - The name of the .edf file analyzed.
   * detection - Stores detection quality information. Only created when choosing to generate main sequence plots. Has a field for each condition (trigger) name detected, which comprises a struct that is organized as follows:
     * main_sequence_r [variable] - The log-log Pearson correlation between the current condition's saccade amplitudes and velocities. NaN indicates there were too few (<=2) saccades detected to calculate the Pearson correlation.
     * main_sequence_p [variable] - The _p_ value corresponding with the given Pearson correlation, given _n-2_ degrees-of-freedom with _n_ defined as the number of saccades detected. NaN indicates there were too few (<=2) saccades detected to calculate the Pearson correlation.
