@@ -12,6 +12,6 @@ Through this control, you should specify the directory unto which all analysis o
 To choose a folder, press the 'Browse' button. The full path of the selected output folder will appear inside the box to the left of the button. In case the folder already includes output from a previous analysis, you will be prompted to agree to override the previous results or to cancel and choose a different folder.
 ![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/012f9077-6f03-4480-83a8-be7697f21f94)
 
-When two or more .ETA files are loaded, the 'Create Individual Analysis Structs' tickbox becomes visible. Clicking on it will generate a [MATLAB analysis struct](https://github.com/coriumgit/eye-tracker-analyzer/wiki/Output#matlab-analysis-structs) from each individual .ETA file instead of aggregating their results into a single one.
+When two or more .ETA files are loaded, the 'Create Individual Analysis Structs' tickbox becomes visible. Clicking on it will generate a [MATLAB analysis struct](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#matlab-analysis-structs) from each individual .ETA file instead of aggregating their results into a single one.
 
 ![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/8aee0ab9-fa8c-400e-9deb-516a6f9eb691)
