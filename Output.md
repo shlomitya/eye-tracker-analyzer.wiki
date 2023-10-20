@@ -1,8 +1,8 @@
 The analyzer will produce the following outputs within the [output folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) selected in the analysis pane.
-- [Grouped graphs folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#grouped-graphs-folder)
-- [Individual subject folder(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#individual-subject-folders)
+- [Grouped graphs folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#grouped-graphs-folder)
+- [Individual subject folder(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#individual-subject-folders)
 - [An error log](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#error-log)
-- [MATLAB analysis struct(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#matlab-analysis-struct)
+- [MATLAB analysis struct(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#matlab-analysis-structs)
 
 ### Grouped graphs folder
 If ['Generate Group Graphs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created which will contain all group-level plots, according to the analyses selected. Only relevant when two or more .ETA files are loaded.
