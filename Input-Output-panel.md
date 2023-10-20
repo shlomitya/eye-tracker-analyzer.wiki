@@ -14,4 +14,4 @@ To choose a folder, press the 'Browse' button. The full path of the selected out
 
 When two or more .ETA files are loaded, the 'Create Individual Analysis Structs' tickbox becomes visible. Clicking on it will generate a [MATLAB analysis struct](https://github.com/coriumgit/eye-tracker-analyzer/wiki/Output#matlab-analysis-structs) from each individual .ETA file instead of aggregating their results into a single one.
 
-![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/521b0c6a-20bd-49de-888d-de416dd397bd)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/8aee0ab9-fa8c-400e-9deb-516a6f9eb691)
