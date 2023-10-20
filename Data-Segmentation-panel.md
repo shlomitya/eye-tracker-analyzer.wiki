@@ -19,7 +19,7 @@ There are three types of triggers the user can specify:
 
 3. **Trial rejection triggers** (*optional*) - defines that a segment should be ignored. For example, the user can define triggers for fixation breaks or too early response, and use these triggers to ignore trials that include them. When no trial offset triggers are used, a segment will be dropped if a rejection trigger is found within the segment duration as defined by the time segment parameters (see below). When trial offset triggers are used, a segment will be dropped if a rejection trigger is found between trigger onset and offset, or during the time before/after them as defined by the time segment parameters.
 
-![image](https://user-images.githubusercontent.com/96313463/236479193-09e6e1de-ef58-4604-aeda-f5fef647ed6f.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/9442fa51-fee2-45d7-a805-0c949da59b14)
 
 ### Trigger interface
 The interface for adding or removing triggers is identical for all three types of triggers.
