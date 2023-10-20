@@ -64,7 +64,6 @@ To obviate the need to type the triggers and time duration parameters for future
 
 - **Load** button - loads parameters from a previously saved .ap file
 
-![image](https://user-images.githubusercontent.com/96313463/236490045-e90a01cb-eed3-433b-98f3-e8d801555b60.png)
-
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/fa8a08f0-d641-4c9f-bdc1-f178253da152)
 
 **Notice**: the segmentation parameters (triggers and durations) are saved in the .ap file together with any parameters specified in the [[eye movements analysis dialogue]].
