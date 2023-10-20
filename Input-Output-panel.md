@@ -5,7 +5,7 @@ In this section, one specifies the .[[ETA files]] on which the chosen analysis s
 - To add a file or files to the panel, press the folder icon to the left of the panel. Multiple files can be added at once.
 ![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/322e1de9-08af-4079-876c-0480a0d4f05a)
 - To remove a file from the list, select the file or files you wish to remove and press on the red X icon to the left of the panel. Multiple files can be selected by holding the shift or ctrl buttons while clicking on the files.
-![image](https://user-images.githubusercontent.com/96313463/236446172-94fc82e3-f53b-49bf-8334-052311f7150e.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/a2915dc3-696c-4268-bed2-6216a95b5079)
 
 ### Analysis output folder
 Through this control, you should specify the directory unto which all analysis outputs will be saved.
