@@ -1,7 +1,7 @@
 The analyzer will produce the following outputs within the [output folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) selected in the analysis pane.
 - [Grouped graphs folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#grouped-graphs-folder)
 - [Individual subject folder(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#individual-subject-folders)
-- [An error log](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#error-log)
+- [An error log](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#error-log)
 - [MATLAB analysis struct(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#matlab-analysis-struct)
 
 ### Grouped graphs folder
