@@ -1,17 +1,17 @@
-The analyzer will produce the following outputs within the [output folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) selected in the analysis pane.
-- [Grouped graphs folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#grouped-graphs-folder)
-- [Individual subject folder(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#individual-subject-folders)
-- [An error log](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#error-log)
-- [MATLAB analysis struct(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#matlab-analysis-struct)
+The analyzer will produce the following outputs within the [output folder](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) selected in the analysis pane.
+- [Grouped graphs folder](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/_new#grouped-graphs-folder)
+- [Individual subject folder(s)](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/_new#individual-subject-folders)
+- [An error log](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/_new#error-log)
+- [MATLAB analysis struct(s)](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/_new#matlab-analysis-struct)
 
 ### Grouped graphs folder
-If ['Generate Group Graphs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created which will contain all group-level plots, according to the analyses selected. Only relevant when two or more .ETA files are loaded.
+If ['Generate Group Graphs'](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created which will contain all group-level plots, according to the analyses selected. Only relevant when two or more .ETA files are loaded.
 
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/cd710522-cea2-4314-beeb-a168a857f567)
 
 ### Individual subject folder(s)
-If ['Generate Single Graphs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created for each .ETA file loaded, numbered in the order of the loaded files, which will contain single-subject level plots, according to the analyses selected. 
-If ['Create Individual Analysis Structs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) option was selected in the analysis pane, a [MATLAB analysis struct](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#matlab-analysis-struct) will also be created under each folder. 
+If ['Generate Single Graphs'](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created for each .ETA file loaded, numbered in the order of the loaded files, which will contain single-subject level plots, according to the analyses selected. 
+If ['Create Individual Analysis Structs'](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) option was selected in the analysis pane, a [MATLAB analysis struct](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/_new#matlab-analysis-struct) will also be created under each folder. 
 
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/0bd0b68b-9d04-467d-9dcc-3cba0aba1275)
 
@@ -21,7 +21,7 @@ At the root output folder, the toolbox will generate a .txt file containing erro
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/15681465-007b-47a2-a71b-bc66f53990db)
 
 ### MATLAB analysis struct(s)
-At the root output folder, the toolbox will generate a MATLAB struct that contains all analysis parameters, data inspection manual changes, raw eye positions, and extracted saccade measurements. When a single .ETA file is loaded, the struct will include only that participant's analysis results. When multiple .ETA files are loaded and the ['Create Individual Analysis Structs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) option is not selected, the struct will aggregate the output of all participants. If selected, the struct will only include the group-level parameters and statistics, while the individual-level output will be created and saved in a struct under each [individual's folder](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#individual-subject-folders).
+At the root output folder, the toolbox will generate a MATLAB struct that contains all analysis parameters, data inspection manual changes, raw eye positions, and extracted saccade measurements. When a single .ETA file is loaded, the struct will include only that participant's analysis results. When multiple .ETA files are loaded and the ['Create Individual Analysis Structs'](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) option is not selected, the struct will aggregate the output of all participants. If selected, the struct will only include the group-level parameters and statistics, while the individual-level output will be created and saved in a struct under each [individual's folder](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/_new#individual-subject-folders).
 
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/36d62f05-2bce-49a8-83fb-6ce6620be81e)
 
@@ -68,18 +68,18 @@ The structure of the analysis struct is as follows:
     * main_sequence_r [variable] - The log-log Pearson correlation between the current condition's saccade amplitudes and velocities. NaN indicates there were too few (<=2) saccades detected to calculate the Pearson correlation.
     * main_sequence_p [variable] - The _p_ value corresponding with the given Pearson correlation, given _n-2_ degrees-of-freedom with _n_ defined as the number of saccades detected. NaN indicates there were too few (<=2) saccades detected to calculate the Pearson correlation.
 * parameters [struct] - A structure aggregating all the analysis parameters and options. Contains the following structures:
-  * saccade_analysis_parameters [structure] - Contains all saccade detection parameters selected within the [analysis parameters panel](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-parameters-panel). Contains the following variables:
+  * saccade_analysis_parameters [structure] - Contains all saccade detection parameters selected within the [analysis parameters panel](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-parameters-panel). Contains the following variables:
     * amp_lim (variable) - The defined saccade amplitude upper limit [visual degree].
     * amp_lim_low (variable) - The defined saccade amplitude lower limit [visual degree].
     * vel_vec_type (variable) - The algorithm used to convert gaze data to velocity. Currently hidden from the user and set by default to 1, indicating sample-by-sample velocity conversion (i.e., no running average).
-    * detection (string) - The Detection parameter chosen from the [other options](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#other-options). Could be either 'Binocular', 'Monocular (L)' or 'Monocular (R)'. Notice that this parameter saves the detection option picked by the user, which might differ from the detection done in practice (i.e. when selection is no viable in the data).
+    * detection (string) - The Detection parameter chosen from the [other options](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#other-options). Could be either 'Binocular', 'Monocular (L)' or 'Monocular (R)'. Notice that this parameter saves the detection option picked by the user, which might differ from the detection done in practice (i.e. when selection is no viable in the data).
     * vel_threshold (variable) - The defined velocity threshold [visual degrees / ms].
     * saccade_dur_min (variable) - The defined minimum time between saccades [ms].
     * frequency_max (variable) - The defined minimum duration for a saccade [ms].
     * do_filter (logical) - Whether lowpass filtering was performed (1) or not (0). Set to 1 by default.
     * filter_bandpass (variable) - the defined lowpass filter cutoff frequency [Hz].
   * graph_parameters (struct) - Contains all parameters related to graph generation. Consists of the following variable:
-    * smoothing_window_len (variable) - The smoothing window length for saccade rate [ms] defined in the [analysis options](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options).
-  * blink_analysis_parameters - Contains all parameters related to the blink detection algorithm defined in the [other options](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#other-options). Consists of the following:
+    * smoothing_window_len (variable) - The smoothing window length for saccade rate [ms] defined in the [analysis options](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options).
+  * blink_analysis_parameters - Contains all parameters related to the blink detection algorithm defined in the [other options](https://github.com/shlomitiya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#other-options). Consists of the following:
     * blink_delta (variable) - The defined blink delta [ms].
     * blink_detection (string) - The selected blink detection algorithm. Can be either 'Eye Tracker', 'Pupil-based', or 'Eye-tracker_and_pupil-based'.
