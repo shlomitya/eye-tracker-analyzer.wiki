@@ -44,7 +44,7 @@ The panel to the left of the triggers consists of three textboxes that define th
 
 2. **Post-offset-trigger segment duration** - the period [ms] that should be added to the segment after the trial offset trigger. This parameter can only be specified if at least one trial offset trigger has been defined, in which case it has to be specified and should be any positive number, but can be set to zero in case no post-offset trigger duration is required. This period is common to all offset triggers used and cannot be varied for different conditions at the moment.
 
-![image](https://user-images.githubusercontent.com/96313463/236486680-f39cd1fa-0d60-423a-8f17-d4a5609942c5.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/55dca6b7-0b32-4942-98ab-9a1f9d23d1f5)
 
 3. **Analysis segment duration** - this parameter has different behaviour, according to whether trial offset triggers are used. 
 
