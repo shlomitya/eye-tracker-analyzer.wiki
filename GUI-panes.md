@@ -2,7 +2,7 @@ EyeTrackerAnalyzer consists of 4 GUI (graphical user interface) pages. The first
 
 The different pages can be navigated within the GUI via the Action drop-down menu at the upper-left corner.
 
-![image](https://user-images.githubusercontent.com/96313463/236497829-c0ab440b-cf72-42b6-b430-b2d52a3a1813.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/2223ad12-843e-47c0-8955-94c6645d8080)
 
 1. [[Analysis Pane]] - The main page, through which .[[ETA files]] are loaded and segmented, and further analysis is performed.
 
