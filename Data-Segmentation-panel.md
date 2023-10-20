@@ -54,7 +54,7 @@ The panel to the left of the triggers consists of three textboxes that define th
 
 - In both cases (with or without trial offset triggers) - this parameter has to be specified, and it accepts any positive, non-zero value.
 
-![image](https://user-images.githubusercontent.com/96313463/236488834-c1b5b917-fee4-40f8-ad79-de98c8ba3c23.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/12742589-d034-4e4b-8e9a-523f98e29e12)
 
 ### Save and Load parameters buttons
 To obviate the need to type the triggers and time duration parameters for future analyses, it is possible to save these parameters and to later load them. The parameters are saved as an analysis parameters file (.ap), which is independent of any .ETA files that are currently loaded.
