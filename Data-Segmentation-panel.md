@@ -60,7 +60,8 @@ The panel to the left of the triggers consists of three textboxes that define th
 To obviate the need to type the triggers and time duration parameters for future analyses, it is possible to save these parameters and to later load them. The parameters are saved as an analysis parameters file (.ap), which is independent of any .ETA files that are currently loaded.
 - **Save** button - saves the current parameters into a new .ap file
 
-![image](https://user-images.githubusercontent.com/96313463/236489776-e3b0dfdb-b0cb-4e97-843f-dc26eb2af135.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/4b3ac7ed-86fe-49b1-a559-fa7cfcc34cad)
+
 - **Load** button - loads parameters from a previously saved .ap file
 
 ![image](https://user-images.githubusercontent.com/96313463/236490045-e90a01cb-eed3-433b-98f3-e8d801555b60.png)
