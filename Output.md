@@ -11,7 +11,7 @@ If ['Generate Group Graphs'](https://github.com/shlomitya/eye-tracker-analyzer/w
 
 ### Individual subject folder(s)
 If ['Generate Single Graphs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created for each .ETA file loaded, numbered in the order of the loaded files, which will contain single-subject level plots, according to the analyses selected. 
-If ['Create Individual Analysis Structs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) option was selected in the analysis pane, a [MATLAB analysis struct](https://github.com/shlomitya/eye-tracker-analyzer/wiki/_new#matlab-analysis-struct) will also be created under each folder. 
+If ['Create Individual Analysis Structs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) option was selected in the analysis pane, a [MATLAB analysis struct](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#matlab-analysis-structs) will also be created under each folder. 
 
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/0bd0b68b-9d04-467d-9dcc-3cba0aba1275)
 
