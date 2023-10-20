@@ -3,4 +3,4 @@ The analysis pane is the main pane through which the analysis is performed. This
 2. The [[Data Segmentation panel]]
 3. The [[Analysis Buttons]]
 
-![image](https://user-images.githubusercontent.com/96313463/236445056-99a6fc59-e0d5-40bc-a0f7-55820f00dffc.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/eea924a3-2a63-4559-8166-bec3da76c13d)
