@@ -40,7 +40,7 @@ When required, the user can aggregate several triggers to define the same condit
 The panel to the left of the triggers consists of three textboxes that define the duration of the segmented data. All the durations are specified in ms, and are converted to samples via the toolbox while taking into consideration the sampling rate, which is automatically detected by the toolbox.
 1. **Pre-onset-trigger segment duration** - the baseline period [ms] to add before the segment prior to the trial onset trigger. This parameter has to be specified and should be any positive number, but can be set to zero in case no baseline is required. The baseline period is common to all onset triggers used and cannot be varied for different conditions at the moment. **Notice**: the toolbox will try to find the sample time corresponding to the onset trigger minus the baseline period, and if no such sample is found, will discard the onset trigger. Therefore, the baseline period defined should not exceed the time between the recording onset and the trigger onset of interest.
 
-![image](https://user-images.githubusercontent.com/96313463/236484973-86fcd9f5-470e-4e9f-8500-f2d9822de92e.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/cd6ed98d-ecee-4ada-82ef-c32a85d6e40a)
 
 2. **Post-offset-trigger segment duration** - the period [ms] that should be added to the segment after the trial offset trigger. This parameter can only be specified if at least one trial offset trigger has been defined, in which case it has to be specified and should be any positive number, but can be set to zero in case no post-offset trigger duration is required. This period is common to all offset triggers used and cannot be varied for different conditions at the moment.
 
