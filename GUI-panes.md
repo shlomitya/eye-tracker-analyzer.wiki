@@ -6,7 +6,7 @@ The different pages can be navigated within the GUI via the Action drop-down men
 
 1. [[Analysis Pane]] - The main page, through which .[[ETA files]] are loaded and segmented, and further analysis is performed.
 
-![image](https://user-images.githubusercontent.com/96313463/236443436-dda99fdd-7e21-4540-b0e1-bfbec0532aa6.png)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/3bdb40ff-3034-4a6a-8a71-c634f529b2ae)
 
 2. [[Multiple Data Files Per Subject Packaging Pane]] - Allows aggregating multiple raw eye-tracker data files (.EDF or .mat format) into a single .ETA file.
 
