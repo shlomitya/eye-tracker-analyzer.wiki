@@ -1,5 +1,5 @@
-The middle section of the [[analysis pane]] allows the user to specify the trigger (i.e., events) around which the data should be segmented. Each trigger often compromises a condition, and individual segments compromise the condition trials.
-This panel can be further subdivided into three components:
+The second section of the [[analysis pane]] allows the user to specify the trigger (i.e., events) around which the data should be segmented. Each trigger often compromises a condition, and individual segments compromise the condition trials.
+This panel can be further subdivided into the following components:
 1. [Triggers panel](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Data-Segmentation-panel#triggers-panel), on the left
 2. [Time segment panel](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Data-Segmentation-panel#time-segment-panel), on the right
 3. [Save and Load parameters buttons](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Data-Segmentation-panel#save-and-load-parameters-buttons), below and to the left
