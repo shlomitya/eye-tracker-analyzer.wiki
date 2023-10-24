@@ -1,4 +1,4 @@
-Pressing Analyze Movements on the [[analysis buttons]] of the [[analysis pane]] will open a pop-up window in which the analysis parameters and options can be inserted. This window can be broken down into the following parts:
+Pressing the "Extract and analyze data" button on the [[analysis pane]] will open a pop-up window in which the analysis parameters and options can be inserted. This window can be broken down into the following parts:
 - [Analysis options](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options)
 - [Analysis parameters panel](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#Analysis-parameters-panel)
 - [Other options](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#other-options)
