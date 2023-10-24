@@ -72,4 +72,6 @@ To obviate the need to type the triggers and time duration parameters for future
 ## Extract and analyze data button
 
 At the bottom of the [[analysis pane]] is the "Extract and analyze data" button that initiates the analysis. Pressing this button opens the [[eye movements analysis dialogue]] to define further parameters and analysis options.
-To press the button, at least one .ETA file needs to be loaded, and an output directory should be selected (see [[input/output panel]]). In addition, at least one onset trigger has to be defined, along with the pre-onset-trigger segment duration parameter and the analysis segment duration parameter (see [[data segmentation panel]]). If an offset trigger is defined, the post-offset-trigger segment duration parameter must also be defined.
+To press the button, at least one .ETA file needs to be loaded, and an output directory should be selected (see [[input/output panel]]). In addition, at least one onset trigger has to be defined, along with the pre-onset-trigger segment duration parameter and the analysis segment duration parameter. If an offset trigger is defined, the post-offset-trigger segment duration parameter must also be defined.
+
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/13e85465-e0ac-4ca6-aa7a-39a17732a365)
