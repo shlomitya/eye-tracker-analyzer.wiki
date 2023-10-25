@@ -53,4 +53,4 @@ Saves or loads the detection parameters and options, along with the trigger and 
 - *Go* button - Starts the eye movement analysis. A window containing a progress bar and information will pop up once pressed.
 - *Cancel* button - Closes the eye movement analysis dialogue and returns to the [[analysis pane]].
 
-![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/08211e22-2eba-47d8-a6bc-af7428cca201)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/691997d7-7264-484e-9dea-8800e543571a)
