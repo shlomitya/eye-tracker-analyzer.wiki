@@ -27,7 +27,7 @@ The middle column includes parameters that control the saccade detection algorit
 - *Min saccade duration [ms]* - The number of consecutive samples (converted from ms) that need to fall above the velocity threshold in order to be considered a saccade. See minimal duration parameter in [Engbert & Kligl (2003)](https://doi.org/10.1016/S0042-6989(03)00084-1). Default value set to 6 ms.
 - *Lowpass filter [Hz]* - the frequency cuttoff for the zero-phase Butterworth lowpass filter that is applied to the data. Filtering helps to reduce high-frequency noise that affects gaze velocity and can obscure saccades. Default set to 60 Hz.
 
-![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/b38af56d-7ac2-4540-9678-1853705fd110)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/b7944efe-731f-44cb-9a59-98586db4148f)
 
 ### Other options
 The rightmost column contains additional options related to pre-processing and extraction:
