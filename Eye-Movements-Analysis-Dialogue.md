@@ -16,8 +16,7 @@ The leftmost column contains several tick boxes that control which analysis will
 - *Plot individual figures* - Generates a figure of each of the above analysis options for each .ETA file loaded. Graphs will be saved under each subject's folder.
 - *Plot group figures* - When two or more .ETA files are loaded, checking this tick box will average the measurements across participants and produce group-level output graphs.
 
-![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/9ecc091c-6a7a-44d3-b6cd-3b8b065b17c2)
-
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/fe758b80-9053-403a-b0db-961e0d7a2aaf)
 
 ### Analysis parameters panel
 The middle column includes parameters that control the saccade detection algorithm.
