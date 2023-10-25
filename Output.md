@@ -26,7 +26,7 @@ At the root output folder, the toolbox will generate a MATLAB struct that contai
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/36d62f05-2bce-49a8-83fb-6ce6620be81e)
 
 The structure of the analysis struct is as follows:
-* eye_movement_data [struct] - A structure summarizing all subject-level analyzed eye-movement data. Organized by subject (.ETA filename) and includes the following:
+* *eye_movement_data* [struct] - A structure summarizing all subject-level analyzed eye-movement data. Organized by subject (.ETA filename) and includes the following:
   * saccades [struct] - Stores saccade-related data. Has a field for each condition (trigger) name detected, which comprises a struct that is organized as follows:
     * number_of_saccades [vector] - A 1 x _T_ vector that stores the number of saccades detected for each trial _t_. NaN denotes rejected trial.
     * durations [cell array] - A 1 x _T_ cell array in which each cell contains a 1 x _N<sub>t</sub>_ saccade durations [ms, defined onset to offset] detected for saccades 1 to _n_ in trial _t_. Empty cell denotes no saccades detected or rejected trial.
