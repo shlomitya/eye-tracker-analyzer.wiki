@@ -40,7 +40,7 @@ The rightmost column contains additional options related to pre-processing and e
 - *Perform visual data inspection* - Checking this tick box will open the [[Data Inspector]] GUI after pre-processing and saccade detection are complete. Default value set to true.
   - *Data inspection display range [std from mean]* - The default range (in standard deviations of visual degrees from the mean) to set the horizontal and vertical components of the data inspection GUI. Setting a constant range allows different trials and participants to be comparable. Since this range may not fit every trial and participant, it can be overridden within the data inspection GUI. Default value set to 2.2 std from the mean.
 
-![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/ad4bfe80-485c-44cc-b222-6aaca77d9419)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/9b7869e9-626b-4198-b447-dbd277715609)
 
 ### Save & load parameters buttons
 Saves or loads the detection parameters and options, along with the trigger and segmentation parameters from the [[data segmentation panel]], into an analysis parameter file (.ap file), which is independent of any .ETA files are currently loaded.
