@@ -47,7 +47,7 @@ Saves or loads the detection parameters and options, along with the trigger and 
 - *Save Parameters* - Saves the current parameters into a new .ap file.
 - *Load Parameters* - Loads parameters from a previously saved .ap file.
 
-![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/a134c73e-4e11-4644-94a5-7e37f483fa34)
+![image](https://github.com/shlomitya/eye-tracker-analyzer/assets/96313463/46270b9d-46af-42e1-a48a-58e9a701bef5)
 
 ### Start and cancel analysis buttons
 - *Go* button - Starts the eye movement analysis. A window containing a progress bar and information will pop up once pressed.
