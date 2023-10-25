@@ -5,12 +5,12 @@ The analyzer will produce the following outputs within the [output folder](https
 - [MATLAB analysis struct(s)](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#matlab-analysis-structs)
 
 ### Grouped graphs folder
-If ['Generate Group Graphs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created which will contain all group-level plots, according to the analyses selected. Only relevant when two or more .ETA files are loaded.
+If ['Plot group figures'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created which will contain all group-level plots, according to the analyses selected. Only relevant when two or more .ETA files are loaded.
 
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/cd710522-cea2-4314-beeb-a168a857f567)
 
 ### Individual subject folder(s)
-If ['Generate Single Graphs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created for each .ETA file loaded, numbered in the order of the loaded files, which will contain single-subject level plots, according to the analyses selected. 
+If ['Plot individual figures'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Eye-Movements-Analysis-Dialogue#analysis-options) was selected within the eye movements analysis dialogue, a folder will be created for each .ETA file loaded, numbered in the order of the loaded files, which will contain single-subject level plots, according to the analyses selected. 
 If ['Create Individual Analysis Structs'](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Input-Output-panel#analysis-output-folder) option was selected in the analysis pane, a [MATLAB analysis struct](https://github.com/shlomitya/eye-tracker-analyzer/wiki/Output#matlab-analysis-structs) will also be created under each folder. 
 
 ![image](https://github.com/coriumgit/eye-tracker-analyzer/assets/96313463/0bd0b68b-9d04-467d-9dcc-3cba0aba1275)
